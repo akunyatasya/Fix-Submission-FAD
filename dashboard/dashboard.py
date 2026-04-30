@@ -91,7 +91,7 @@ bystate_df = create_bystate_df(main_df)
 rfm_df = create_rfm_df(main_df)
 
 # --- HEADER ---
-st.title("📊 E-Commerce Sales Dashboard")
+st.title(" E-Commerce Sales Dashboard")
 st.markdown("**Analisis Performa Penjualan & Perilaku Pelanggan**")
 st.markdown("---")
 
